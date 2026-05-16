@@ -1,4 +1,4 @@
-# Proper Dark Mode Chrome Extension
+# Welcome to the dark side
 
 A small Manifest V3 Chrome extension that turns normal web pages into dark mode by default.
 
